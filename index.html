@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word Guess Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-box">
+    <h1>💖 Word Guess 💖</h1>
+
+    <p id="word">_ _ _ _</p>
+    <p id="message">Guess a letter!</p>
+    <p id="attempts">Attempts left: 5</p>
+
+    <input type="text" id="guessInput" maxlength="1" placeholder="a">
+    <button onclick="makeGuess()">Guess</button>
+
+    <button class="reset" onclick="resetGame()">Restart 🔄</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
